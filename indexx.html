@@ -1,0 +1,346 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>PYTHONCODE.ORG | Learn Python</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #080d18;
+    color: white;
+}
+
+header {
+    background: #101827;
+    padding: 25px;
+    text-align: center;
+    border-bottom: 2px solid #00ff99;
+}
+
+header h1 {
+    color: #00ff99;
+    font-size: 35px;
+}
+
+header p {
+    color: #aaa;
+    margin-top: 10px;
+}
+
+nav {
+    background: #111827;
+    padding: 20px;
+    text-align: center;
+    position: sticky;
+    top: 0;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 12px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #00ff99;
+}
+
+.hero {
+    padding: 100px 20px;
+    text-align: center;
+    background: linear-gradient(135deg, #080d18, #10352a);
+}
+
+.hero h2 {
+    color: #00ff99;
+    font-size: 42px;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    color: #ddd;
+    font-size: 18px;
+    margin-bottom: 30px;
+}
+
+button {
+    background: #00ff99;
+    color: #000;
+    border: none;
+    padding: 14px 30px;
+    border-radius: 8px;
+    font-size: 17px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover {
+    background: white;
+}
+
+.section {
+    padding: 65px 20px;
+    text-align: center;
+}
+
+.section h2 {
+    color: #00ff99;
+    font-size: 32px;
+    margin-bottom: 25px;
+}
+
+.section p {
+    color: #ccc;
+    line-height: 1.8;
+}
+
+.cards {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+}
+
+.card {
+    background: #172235;
+    width: 250px;
+    padding: 30px;
+    border: 1px solid #00ff99;
+    border-radius: 12px;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 0 20px #00ff9955;
+}
+
+.card h3 {
+    color: #00ff99;
+    margin-bottom: 15px;
+}
+
+.code-box {
+    background: #111827;
+    max-width: 650px;
+    margin: auto;
+    padding: 25px;
+    text-align: left;
+    border: 1px solid #00ff99;
+    border-radius: 12px;
+    overflow-x: auto;
+}
+
+pre {
+    color: #00ff99;
+    font-size: 16px;
+}
+
+input, textarea {
+    width: 90%;
+    max-width: 400px;
+    padding: 14px;
+    margin: 12px;
+    background: #172235;
+    border: 1px solid #00ff99;
+    border-radius: 8px;
+    color: white;
+}
+
+footer {
+    background: #101827;
+    text-align: center;
+    padding: 30px;
+    border-top: 2px solid #00ff99;
+    color: #aaa;
+}
+
+footer span {
+    color: #00ff99;
+}
+
+@media(max-width: 600px) {
+    header h1 {
+        font-size: 25px;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 8px;
+    }
+
+    .hero h2 {
+        font-size: 30px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>🐍 PYTHONCODE.ORG</h1>
+    <p>Learn • Practice • Build</p>
+</header>
+
+<nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#courses">Courses</a>
+    <a href="#examples">Examples</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<section class="hero" id="home">
+    <h2>Welcome To PythonCode.org</h2>
+
+    <p>
+        Learn Programming From Zero To Advanced.
+        <br>
+        Build Your Coding Future With Us!
+    </p>
+
+    <button onclick="startLearning()">
+        Start Learning
+    </button>
+</section>
+
+<section class="section" id="about">
+    <h2>About Us</h2>
+
+    <p>
+        Welcome to PYTHONCODE.ORG.
+        <br>
+        Our goal is to make programming simple.
+        <br>
+        Learn coding, practice examples and
+        improve your programming skills.
+    </p>
+</section>
+
+<section class="section" id="courses">
+    <h2>Our Programming Courses</h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>🐍 Python</h3>
+            <p>Learn Python from Basic to Advanced.</p>
+        </div>
+
+        <div class="card">
+            <h3>🌐 HTML</h3>
+            <p>Learn how to create websites.</p>
+        </div>
+
+        <div class="card">
+            <h3>🎨 CSS</h3>
+            <p>Design beautiful websites.</p>
+        </div>
+
+        <div class="card">
+            <h3>⚡ JavaScript</h3>
+            <p>Create interactive websites.</p>
+        </div>
+
+        <div class="card">
+            <h3>💻 C++</h3>
+            <p>Learn C++ programming.</p>
+        </div>
+
+    </div>
+</section>
+
+<section class="section" id="examples">
+    <h2>Python Code Example</h2>
+
+    <div class="code-box">
+<pre>
+# PythonCode.org
+
+name = "Akash"
+
+print("Hello", name)
+
+print("Welcome to Python!")
+
+# Happy Coding!
+</pre>
+    </div>
+</section>
+
+<section class="section" id="contact">
+    <h2>Contact Us</h2>
+
+    <form onsubmit="sendMessage(event)">
+
+        <input
+            type="text"
+            placeholder="Enter Your Name"
+            required
+        >
+
+        <input
+            type="email"
+            placeholder="Enter Your Email"
+            required
+        >
+
+        <textarea
+            rows="5"
+            placeholder="Write Your Message"
+            required
+        ></textarea>
+
+        <br>
+
+        <button type="submit">
+            Send Message
+        </button>
+
+    </form>
+</section>
+
+<footer>
+    <h2>🐍 PYTHONCODE.ORG</h2>
+
+    <p>Created By <span>Akash</span></p>
+
+    <p>Learn • Practice • Build</p>
+
+    <br>
+
+    <p>© 2026 PYTHONCODE.ORG</p>
+</footer>
+
+<script>
+
+function startLearning() {
+    document.getElementById("courses")
+        .scrollIntoView({behavior: "smooth"});
+}
+
+function sendMessage(event) {
+    event.preventDefault();
+
+    alert("Thank you for visiting PythonCode.org!");
+
+    event.target.reset();
+}
+
+</script>
+
+</body>
+</html>
